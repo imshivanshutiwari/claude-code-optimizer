@@ -1,0 +1,34 @@
+{
+  "name": "claude-nexus",
+  "version": "1.0.0",
+  "description": "The Ultimate Claude Code Token Optimizer — Unified Proxy + MCP + Memory in one daemon.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nexus": "./dist/bin/nexus.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/bin/nexus.ts",
+    "start": "node dist/bin/nexus.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["claude", "token", "optimizer", "mcp", "proxy", "compression"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^11.8.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
