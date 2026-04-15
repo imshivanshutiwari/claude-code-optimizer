@@ -19,6 +19,16 @@
 
 ---
 
+## 📸 Dashboard & Analytics
+
+Nexus includes a beautiful, local HTML dashboard to visualize your token savings and session history.
+
+<p align="center">
+  <img src="assets/dashboard.webp" alt="Claude Nexus Dashboard" width="800">
+</p>
+
+---
+
 ## Where Nexus Fits
 
 ```
